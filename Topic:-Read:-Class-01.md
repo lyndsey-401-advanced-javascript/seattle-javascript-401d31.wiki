@@ -20,3 +20,6 @@ Bookmark
 ES6 Features
 npm docs
 
+Our Class 01 readings focused on Node- utilization and what the node environment is. We are also introduced to test driven development methods. 
+So, what is Node? 
+
