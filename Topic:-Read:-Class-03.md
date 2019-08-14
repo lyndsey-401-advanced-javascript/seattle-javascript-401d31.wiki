@@ -18,5 +18,5 @@ Key Terms:
 
 THREAD: another running process whose execution may be interwoven with other programs by the operating system—(since most modern computers contain multiple processors, multiple threads may even run at the same time, on different processors)
 
-CALLBACK: 
+CALLBACK: a function passed into another function as an argument, which is then invoked inside the outer function to complete the given process
 
