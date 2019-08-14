@@ -1,14 +1,22 @@
-In synchronous programming, things happen one at a time. When you
-call a function that performs a long-running action, it returns only when the
-action has finished and it can return the result. This stops your program for
-the time the action takes.
-An asynchronous model allows multiple things to happen at the same time.
-When you start an action, your program continues to run. When the action
-finishes, the program is informed and gets access to the result (for example,
-the data read from disk).
-We can compare synchronous and asynchronous programming using a small
-example: a program that fetches two resources from the network and then
-combines results.
-In a synchronous environment, where the re
+Read
+fs module docs
+understanding error first callbacks
+eloquent javascript - Async (Chapter 11)
+ydkjs - Async
+ydkjs - Callbacks
+ydkjs - Promises
+mdn - async/await
+understanding jest mocks
 
-single-threaded (one-at-a-time) event loop queue that drives all "events" (async function invocations
+We are stepping into asynchronous programming and threading. In a synchronous program model, your processes can only happen one at a time. Every function you call has to run completely -and finish- before it can move onto the next task. This is inefficient. What if there are other things that your computer's processor could be doing in the meantime? Or other functions it could initiate while one function runs? 
+
+Enter asynchronous programming. It allows for multiple 'things' to happen in your code at once, by letting a function run in the background and rapidly switching between threads of other functions while it waits for previous processes to complete. When that action is completed, the result is sent back and can be accessed by the callback in the function requesting the data in the first place. 
+
+
+
+Key Terms:
+
+THREAD: another running process whose execution may be interwoven with other programs by the operating system—(since most modern computers contain multiple processors, multiple threads may even run at the same time, on different processors)
+
+CALLBACK: 
+
