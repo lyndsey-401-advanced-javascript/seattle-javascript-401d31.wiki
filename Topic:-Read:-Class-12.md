@@ -9,6 +9,7 @@ OAuth grants websites or apps access to information on other websites but doesn'
 OAuth provides 'secure delegated access' on behalf of a user. Designed for HTTP, OAuth allows access Tokens to be issued to the third-party entity, upon approval of resource owner (e.g. Facebook). 
 
 Important Terms: 
+
 Third-Party Application or "Client" - the application that is attempting to get access to the user's account. It needs to get permission from the user before it can do so.
 
 API or "Resource Server" - the API server used to access the user's information.
