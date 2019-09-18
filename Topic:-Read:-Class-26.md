@@ -3,6 +3,12 @@ react hello world
 introducing JSX
 rendering elements
 
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+
+this is valid React because it accepts a single prop (property), object argument with data and returns a React element
+
 The building blocks of react apps are components and elements. React is a JavaScript library.
 
 Elements are the smallest building blocks. Components are 'made of' elements. 
